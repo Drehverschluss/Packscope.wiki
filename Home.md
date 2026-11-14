@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Drehverschluss/Packscope/main/src/main/resources/packscope.png" alt="Packscope" width="160">
+</p>
+
 # Packscope
 
 Packscope shows **resource pack conflicts** right in the resource pack screen, like the conflict view of
@@ -20,7 +24,7 @@ Minecraft 1.21.1, NeoForge, client only.
 - **Reports** as Markdown and JSON, from the detail window or with `/packscope report`. See
   [Reports and commands](Reports-and-Commands).
 - **Read only:** Packscope never changes packs, the pack order or files of other mods.
-- **Optional [Packed Packs](https://github.com/fishstiz/packed_packs) support:** the same icons, tooltips and detail
+- **Optional [Packed Packs](https://www.curseforge.com/minecraft/mc-mods/packed-packs) support:** the same icons, tooltips and detail
   window in the Packed Packs screen, plus right-click menu items. See [Packed Packs](Packed-Packs).
 
 ## Quick start
@@ -33,7 +37,7 @@ Minecraft 1.21.1, NeoForge, client only.
 | Mod | Version | Needed |
 |---|---|---|
 | NeoForge | 21.1.265 or newer | yes |
-| [Packed Packs](https://github.com/fishstiz/packed_packs) | 2.3 or newer (tested with 2.3.1) | no, optional |
+| [Packed Packs](https://www.curseforge.com/minecraft/mc-mods/packed-packs) | 2.3 or newer (tested with 2.3.1) | no, optional |
 
 Packscope only covers **resource packs**. Datapacks are not supported; the datapack screen stays as it is.
 

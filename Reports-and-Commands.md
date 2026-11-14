@@ -52,7 +52,7 @@ Sections:
 
 | Section | Content |
 |---|---|
-| **Load order (top = highest priority)** | Table of every pack: name, id, type, scan, files, status, wins, loses, notes |
+| **Load order (top = highest priority)** | Table of every pack: name, id, type, scan, files, status, overrides, overridden, notes |
 | **Completely covered packs** | Why each of them has no effect (only if there is one) |
 | **Pack against pack** | Every pair that is not marked, with its numbers |
 | **Intended (marked as wanted)** | Every marking with its state; the marked conflicts are one line per pair here, not one per file |
@@ -77,23 +77,11 @@ In the load order table, **Type** is `resource pack`, `resource pack (hidden)`, 
 | `lookup` | Mod or vanilla resources: only asked for the files that resource packs also have |
 | `fallback (approximate)` | Pack of an unknown kind, listed through the game; may miss files (see [[Compatibility]]) |
 
-**Status** uses short names in the report:
-
-| In the report | In the game |
-|---|---|
-| Completely covered | Completely covered |
-| Against marking | Against marking |
-| Replaces sounds | Replaces sounds |
-| Wins and loses | Overrides and is overridden |
-| Wins | Overrides other packs |
-| Loses | Is overridden |
-| Intended only | Only intended conflicts |
-| No conflict | No conflict |
-
-Mod and vanilla packs have no status (`–`).
+**Status** uses the same names as the game: Completely covered, Against marking, Replaces sounds, Overrides and is
+overridden, Overrides other packs, Is overridden, Only intended conflicts, No conflict. Mod and vanilla packs have no status (`–`).
 
 **Notes** can say: hidden (not in the pack screen), injected (not in the pack screen) by *mod*, part of *parent*, only
-copies of …, *n* identical, against marking, intended: *x* wins, *y* losses, hidden by filter, hides *n* (filter),
+copies of …, *n* identical, against marking, intended: overrides *x*, overridden *y*, hidden by filter, hides *n* (filter),
 `.mcmeta` without effect, and more.
 
 ## The JSON report
@@ -114,7 +102,7 @@ copies of …, *n* identical, against marking, intended: *x* wins, *y* losses, h
 | `modOverrides`, `modOverrideList` | Mod and vanilla info, numbers per pack and mod, and the single entries |
 | `warnings` | All warnings |
 
-The `status` values are `completely_covered`, `against_marking`, `replaces_sounds`, `wins_and_loses`, `wins`, `loses`,
+In the JSON report the `status` values are the fixed keys `completely_covered`, `against_marking`, `replaces_sounds`, `wins_and_loses`, `wins`, `loses`,
 `intended_only` and `no_conflict`. The JSON report always lists every language key.
 
 ## Cache

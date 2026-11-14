@@ -30,6 +30,8 @@ Put the file into the `config` folder of your modpack. Your players get:
 - normal icons for every **new** overlap, for example after a pack update or a pack they add themselves,
 - **"Against marking"** if a pair ends up the wrong way round.
 
+Do not ship the `packscope/` folder. It only holds the cache and the reports of your own game.
+
 Markings with `file/...` ids match by **base name**, so they keep working when a pack update changes the version in the
 file name. Check the "Markings" section in "All packs" after an update: every marking should say "works".
 
@@ -54,7 +56,18 @@ Packs made for another game version are only active if they are listed under `in
   "Mark all as intended" and "Remove all markings". See [Packed Packs](Packed-Packs).
 - Moving a zip pack into a Packed Packs folder changes its id (`file/<folder>/<pack>`). Markings still match by base
   name, but `options.txt` and your default options need the new id.
+- If a launcher installs and updates the packs of your modpack (for example the CurseForge app), leave the zip packs
+  directly in `resourcepacks/`. Launchers expect them there and lose track of packs in subfolders.
 - Packs hidden in a profile are still active and still rated; they show up as "(hidden)".
+
+## Test as a new player
+
+Before a release, start the modpack once the way a new player does: move `options.txt` away (with Packed Packs also
+`config/packed_packs/__version.json`), start the game and open the pack screen. The order should be the one you ship,
+and every icon should be grey or gone.
+
+Some mods turn their built-in packs on by themselves on the first start and remember this in a file of their own. If
+packs you turned off are active again, find that file and ship it with your modpack.
 
 ## Checklist
 
@@ -62,4 +75,5 @@ Packs made for another game version are only active if they are listed under `in
 - [ ] No "Replaces sounds" you did not intend.
 - [ ] Every remaining conflict marked; all icons grey or gone.
 - [ ] "Markings" in "All packs": every entry says "works".
-- [ ] `config/packscope-intended.json` and your default options in the modpack.
+- [ ] `config/packscope-intended.json` and your default options in the modpack, but not the `packscope/` folder.
+- [ ] Tested as a new player: same order, only grey icons.

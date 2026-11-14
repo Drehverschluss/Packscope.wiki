@@ -13,7 +13,7 @@ nothing. Players with Packscope can join servers without it, and the other way r
 
 | Mod | Version | Note |
 |---|---|---|
-| [Packed Packs](https://github.com/fishstiz/packed_packs) | 2.3 or newer (tested with 2.3.1) | Optional |
+| [Packed Packs](https://www.curseforge.com/minecraft/mc-mods/packed-packs) | 2.3 or newer (tested with 2.3.1) | Optional |
 
 Packscope hooks into the Packed Packs screen only through its public API. Without Packed Packs, none of that code is
 loaded. Details: [Packed Packs](Packed-Packs).

@@ -1,6 +1,6 @@
 # Packed Packs
 
-[Packed Packs](https://github.com/fishstiz/packed_packs) by fishstiz is a new resource pack screen with profiles,
+[Packed Packs](https://www.curseforge.com/minecraft/mc-mods/packed-packs) by fishstiz is a new resource pack screen with profiles,
 folders and drag and drop. It has no conflict view of its own. If it is installed (version 2.3 or newer, tested with
 2.3.1), Packscope hooks into its screen through the public Packed Packs API. Without Packed Packs, none of this is
 loaded and Packscope works in the vanilla screen alone.

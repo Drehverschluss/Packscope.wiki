@@ -7,9 +7,21 @@ Packscope has one config file and one data file, both in the `config` folder:
 | `config/packscope-client.toml` | Options (client config, created on the first start) |
 | `config/packscope-intended.json` | The intended markings (see [Intended conflicts](Intended-Conflicts#the-file-configpackscope-intendedjson)) |
 
-There is no in-game config screen; edit the TOML file with a text editor. Packscope reads the values each time it
-evaluates, so a change shows the next time the pack screen evaluates (for example when you open it again). A restart
-always works.
+**In the game:** *Mods → Packscope → Config* opens NeoForge's config screen with all options of
+`packscope-client.toml` (lists such as `ignoredPaths` have their own "Edit list" page). You can also edit the TOML file
+with a text editor.
+
+**No restart needed.** Packscope reads the values each time it uses them:
+
+| Option | Takes effect |
+|---|---|
+| `showInVanillaScreen`, `showInPackedPacks` | the next time the pack screen is opened |
+| `ignoreIdentical`, `ignoredPaths`, `allLanguages`, `showModOverridesInTooltip`, `showIntendedSymbol`, `cacheEnabled` | with the next evaluation: when the pack screen is opened, or with the next report |
+| `previewSize` | with the next texture preview |
+| `autoExportReport` | with the next resource reload |
+| `reportListModOverrides` | with the next report |
+
+Turning `cacheEnabled` off does not delete `packscope/cache/`; it is just no longer used.
 
 ## `packscope-client.toml`
 
