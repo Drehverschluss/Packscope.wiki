@@ -2,7 +2,7 @@
 
 [Packed Packs](https://www.curseforge.com/minecraft/mc-mods/packed-packs) by fishstiz is a new resource pack screen with profiles,
 folders and drag and drop. It has no conflict view of its own. If it is installed (version 2.3 or newer, tested with
-2.3.1), Packscope hooks into its screen through the public Packed Packs API. Without Packed Packs, none of this is
+2.4.0), Packscope hooks into its screen through the public Packed Packs API. Without Packed Packs, none of this is
 loaded and Packscope works in the vanilla screen alone.
 
 Packed Packs replaces the vanilla pack screen by default, so with Packed Packs installed this is the screen you will
@@ -47,6 +47,33 @@ In the header, between the profile title and the Packed Packs buttons. It opens 
   icons of the packs inside.
 
 ![Opened folder](https://raw.githubusercontent.com/Drehverschluss/Packscope/main/docs/images/wiki/screen-pp-folder.png)
+
+### Packs from the main folder in a Packed Packs folder
+
+Since Packed Packs 2.4, a folder can show packs that lie directly in `resourcepacks/`, without moving them. List their
+ids under `packIds` in the folder's `packed_packs.folderpack.json`:
+
+```json
+{
+  "module": false,
+  "packIds": ["file/MyTextures.zip", "file/MySounds.zip"]
+}
+```
+
+Nothing is moved: the id stays `file/MyTextures.zip`, so `options.txt`, your default options and your
+[markings](Intended-Conflicts) stay valid. Packscope rates these packs like every other pack, with icon, tooltip and
+right-click items, also inside an opened locked folder. The report lists them under their own ids.
+
+What Packed Packs allows here:
+
+- Only packs that lie directly in `resourcepacks/` and built-in packs. Packs that are already in another folder and
+  folders themselves are ignored.
+- A pack listed by two folders shows up in only one of them (Packed Packs logs a warning).
+- The folder itself has to exist in `resourcepacks/`. It does not need a pack of its own inside.
+- Edit the file while the Packed Packs screen is closed; Packed Packs reads it when the screen opens.
+- An active unlocked folder shows its packs one by one in the right list, as usual. A **locked** folder activates all
+  its packs together at the place of the folder, so the listed packs move with the folder, and Packscope's icons
+  follow.
 
 ## Profiles
 

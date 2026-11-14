@@ -54,8 +54,12 @@ Packs made for another game version are only active if they are listed under `in
 
 - With Packed Packs, sort in its screen: drag and drop with live icons, and the right-click items "Show conflicts",
   "Mark all as intended" and "Remove all markings". See [Packed Packs](Packed-Packs).
-- Moving a zip pack into a Packed Packs folder changes its id (`file/<folder>/<pack>`). Markings still match by base
-  name, but `options.txt` and your default options need the new id.
+- To group zip packs in Packed Packs 2.4 or newer, do not move them into a subfolder. List them under `packIds` in the
+  folder's `packed_packs.folderpack.json` instead, see
+  [Packed Packs](Packed-Packs#packs-from-the-main-folder-in-a-packed-packs-folder). They stay in `resourcepacks/`
+  and keep their ids, so `options.txt`, your default options and your markings stay valid.
+- Moving a zip pack into a subfolder changes its id (`file/<folder>/<pack>`). Markings still match by base name, but
+  `options.txt` and your default options need the new id.
 - If a launcher installs and updates the packs of your modpack (for example the CurseForge app), leave the zip packs
   directly in `resourcepacks/`. Launchers expect them there and lose track of packs in subfolders.
 - Packs hidden in a profile are still active and still rated; they show up as "(hidden)".

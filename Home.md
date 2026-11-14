@@ -37,7 +37,7 @@ Minecraft 1.21.1, NeoForge, client only.
 | Mod | Version | Needed |
 |---|---|---|
 | NeoForge | 21.1.265 or newer | yes |
-| [Packed Packs](https://www.curseforge.com/minecraft/mc-mods/packed-packs) | 2.3 or newer (tested with 2.3.1) | no, optional |
+| [Packed Packs](https://www.curseforge.com/minecraft/mc-mods/packed-packs) | 2.3 or newer (tested with 2.4.0) | no, optional |
 
 Packscope only covers **resource packs**. Datapacks are not supported; the datapack screen stays as it is.
 
